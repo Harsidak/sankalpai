@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+*.db
+
+# Node
+node_modules/
+dist/
+*.log
+
+# Java
+java/out/
+java/db.properties
+java/journal_export.txt
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Editors and OS
+.vscode/
+.idea/
+.claude/
+CLAUDE.md
+*.swp
+.DS_Store
+Thumbs.db
+
+# Private coursework documents
+College report/
